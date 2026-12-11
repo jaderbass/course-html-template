@@ -1,6 +1,9 @@
-# HTML5 & CSS3 – Grundlagen
+# HTML5 & CSS – Grundlagen
 
-Dieses Repository enthält Unterrichtsmaterialien, Codebeispiele und Übungen zu den Grundlagen von **HTML5 und CSS3**.
+![HTML5](https://img.shields.io/badge/HTML5-5.2-orange?logo=html5)
+![CSS](https://img.shields.io/badge/StyleSheet-CSS-663399?logo=css&logoColor=dcbbfd)
+
+Dieses Repository enthält Unterrichtsmaterialien, Codebeispiele und Übungen zu den Grundlagen von **HTML5 und CSS**.
 
 Die Beispiele begleiten den Unterricht und vermitteln schrittweise den Aufbau und die Gestaltung von Webseiten.
 
@@ -16,7 +19,7 @@ Die Beispiele begleiten den Unterricht und vermitteln schrittweise den Aufbau un
 - Grundlagen der Barrierefreiheit
 - Validierung von HTML-Dokumenten
 
-### CSS3
+### CSS
 
 - CSS einbinden und grundlegende Syntax
 - Element-, Klassen- und ID-Selektoren
